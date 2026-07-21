@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A Message for You</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+</head>
+
+<body>
+    <main class="page">
+        <h1>A little message for you ❤️</h1>
+        <p class="instruction">Click the envelope to open it</p>
+
+        <div
+            class="envelope-container"
+            id="envelopeContainer"
+            role="button"
+            tabindex="0"
+            aria-label="Open love letter"
+        >
+            <div class="envelope">
+                <div class="envelope-back"></div>
+
+                <article class="letter">
+                    <h2>Hello, Sarah ❤️</h2>
+
+                    <p>
+                        Every conversation with you makes my day
+                        a little brighter.
+                    </p>
+
+                    <p>
+                        Would you like to go for coffee with me
+                        this weekend?
+                    </p>
+
+                    <div class="response-buttons">
+                        <button id="yesButton" type="button">
+                            Yes! 💕
+                        </button>
+
+                        <button id="maybeButton" type="button">
+                            Maybe 😊
+                        </button>
+                    </div>
+
+                    <p class="response-message" id="responseMessage"></p>
+                </article>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+            </div>
+        </div>
+
+        <button class="reset-button" id="resetButton" type="button">
+            Close envelope
+        </button>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
